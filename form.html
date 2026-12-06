@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AltSchool-inspired application form">
+    <title>Application Form</title>
+</head>
+<body>
+
+    <header>
+        <h1>AltSchool Africa Application Form</h1>
+
+        <nav aria-label="Global navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="form.html" aria-current="page">Application Form</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Application Form</h2>
+            <p>Fill in your details to begin your application.</p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="first-name">First Name:</label>
+                        <input type="text" id="first-name"
+                            name="firstName" autocomplete="given-name"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="last-name">Last Name:</label>
+                        <input type="text" id="last-name"
+                            name="lastName" autocomplete="family-name"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="gender">Gender:</label>
+                        <select id="gender" name="gender" required>
+                            <option value="">Select gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                            <option value="prefer-not-to-say">
+                                Prefer not to say
+                            </option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="date-of-birth">Date of Birth:</label>
+                        <input type="date" id="date-of-birth"
+                            name="dateOfBirth" required>
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Contact Information</legend>
+
+                    <p>
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email"
+                            name="email" autocomplete="email" required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone"
+                            name="phone" autocomplete="tel" required>
+                    </p>
+
+                    <p>
+                        <label for="country">Country:</label>
+                        <select id="country" name="country" required>
+                            <option value="">Select country</option>
+                            <option value="nigeria">Nigeria</option>
+                            <option value="ghana">Ghana</option>
+                            <option value="kenya">Kenya</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="state">State of Residence:</label>
+                        <input type="text" id="state"
+                            name="state" required>
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Educational Information</legend>
+
+                    <p>
+                        <label for="education">Highest Educational Level:</label>
+                        <select id="education" name="education" required>
+                            <option value="">Select education level</option>
+                            <option value="secondary">Secondary School</option>
+                            <option value="diploma">Diploma</option>
+                            <option value="undergraduate">Undergraduate</option>
+                            <option value="bachelors">Bachelor's Degree</option>
+                            <option value="masters">Master's Degree</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="course">Course of Study:</label>
+                        <input type="text" id="course"
+                            name="courseOfStudy">
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Programme Information</legend>
+
+                    <p>
+                        <label for="track">Choose a Programme:</label>
+                        <select id="track" name="track" required>
+                            <option value="">Select programme</option>
+                            <option value="frontend">Frontend Engineering</option>
+                            <option value="backend">Backend Engineering</option>
+                            <option value="cloud">Cloud Engineering</option>
+                            <option value="product-design">Product Design</option>
+                            <option value="data">Data Science</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="referral">How did you hear about us?</label>
+                        <select id="referral" name="referral" required>
+                            <option value="">Select an option</option>
+                            <option value="social-media">Social Media</option>
+                            <option value="friend">Friend or Family</option>
+                            <option value="website">Website</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Account Information</legend>
+
+                    <p>
+                        <label for="password">Password:</label>
+                        <input type="password" id="password"
+                            name="password" autocomplete="new-password"
+                            minlength="8" required>
+                    </p>
+
+                    <p>
+                        <label for="confirm-password">Confirm Password:</label>
+                        <input type="password" id="confirm-password"
+                            name="confirmPassword"
+                            autocomplete="new-password"
+                            minlength="8" required>
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Terms and Conditions</legend>
+
+                    <p>
+                        <input type="checkbox" id="terms"
+                            name="terms" required>
+                        <label for="terms">
+                            I agree to the terms and conditions.
+                        </label>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Submit Application</button>
+                <button type="reset">Reset Form</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <address>
+            Address: Uyo, Nigeria
+        </address>
+        <p>&copy; 2026 Timothy Omega. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
